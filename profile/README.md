@@ -3,7 +3,7 @@
 **Save Together. Grow Together.**
 
 AjoSave is a modern digital Ajo / Thrift / Esusu app.
-It is  for friends, family, traders, and communities that want to save together and collect payout in rotation — without stress
+It is  for friends, family, traders, and communities that want to save together and collect payout in rotation — without stress.
 It is a block-chain system for savings contribution that uses the stellar ecosystem trust line.
 
 ### Our Products
